@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Personality roaster</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+</head>
+<body>
+  <div id="wrapper">
+
+    <!-- INTRO SCREEN -->
+    <div id="intro-screen">
+      <h1>CT Personality Roaster 🔥</h1>
+      <p>answer 5 questions. we'll tell you exactly what kind of crypto person you are.</p>
+      <p class="warning">warning: it will not be nice.</p>
+      <button id="start-btn">find out your type →</button>
+    </div>
+
+    <!-- QUIZ SCREEN -->
+    <div id="quiz-screen" class="hidden">
+      <p id="question-number"></p>
+      <h2 id="question-text"></h2>
+      <div id="options-container"></div>
+    </div>
+
+    <!-- RESULT SCREEN -->
+    <div id="result-screen" class="hidden">
+      <div id="result-card">
+        <div id="result-emoji"></div>
+        <h2 id="result-title"></h2>
+        <p id="result-description"></p>
+        <p id="result-roast"></p>
+        <button id="download-btn">download your roast 💾</button>
+        <button id="restart-btn">try again →</button>
+      </div>
+    </div>
+
+  </div>
+
+  <footer>
+    <p>built by <span>Shaydez</span> · <a href="https://x.com/Shaydez_Defi" target="_blank">@Shaydez_Defi</a></p>
+  </footer>
+
+
+  <script src="app.js"></script>
+</body>
+</html>
